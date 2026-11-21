@@ -13,7 +13,22 @@
   "survivors": "14085",
   "cells": "5094342",
   "fo": "1",
-  "smear": "0"
+  "fo_emax": "0x1.999999999999ap-4",
+  "smear": "0",
+  "maxc": "0",
+  "resumed": "0",
+  "prefix": "mesh",
+  "files": "2",
+  "records": "14085",
+  "surv.0": "289322cc34b711df9345464ec2df587cbab28c6d198871fa6ff1b22849e7aebf",
+  "surv.1": "c55bd189b9892c3771b52aa59a7636564c24d20c7b443614469483bb0cd3d65c",
+  "commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
+  "tree_dirty": "0",
+  "src": "capcert.c,fo.h,ia.h,rig.h,sha256.h",
+  "src_sha256": "d74d37486e5438bffa5760a4d784a27e51012363bcf4e2ee1320b95ec8f7e950",
+  "cc": "13.3.0",
+  "flags": "-O3%20-march=native%20-Wall%20-Wno-unused-function%20-fopenmp%20-DRIGOROUS%20-ffp-contract=off%20-fno-fast-math",
+  "build": "rigorous"
  },
  "input_cells": 14085,
  "cells": 242707,
@@ -22,7 +37,7 @@
  "sym": 23586,
  "failed": 0,
  "fails": [],
- "time": 581.2963163852692,
+ "time": 957.5185248851776,
  "verified": true,
  "kernel": "arb (python-flint)",
  "label": "Arb-verified",
@@ -66,13 +81,19 @@
  ],
  "stamp": {
   "step": "PROOF.md Step 3 (refinement)",
-  "commit": "768cefc0fa4a7b5c840a7bcac8e68a7f09bc34ff",
+  "commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
   "tree_dirty": false,
+  "tree_checked": [
+   "proof",
+   "csrc",
+   "verify.sh",
+   "build.sh"
+  ],
   "versions": {
-   "python": "3.13.16",
+   "python": "3.13.18",
    "python-flint": "0.9.0",
    "FLINT": "3.6.0",
-   "numpy": "2.5.3",
+   "numpy": "2.5.4",
    "scipy": "1.18.1",
    "sympy": "1.14.0",
    "mpmath": "1.3.0"
@@ -91,13 +112,13 @@
    "0.32332565099805344"
   ],
   "machine": "Linux x86_64, 2 cpus",
-  "date_utc": "2026-11-01T01:42:28Z",
-  "seconds": 581.5,
+  "date_utc": "2026-11-05T21:08:25Z",
+  "seconds": 957.8,
   "inputs": {
-   "results/verify_N5/localcert_N5_best.json": "b8db3565641837788b7dcdd4f63f27f5eb7cf0bedeee222516ef75d448b8c0e5",
-   "results/verify_N5/mesh.done": "abec778402145bec784bd0dedcb4ae98fe4467f6b9a0aa6f66ae9189c7d986c2",
-   "results/verify_N5/mesh.surv.0": "0a7c74039c7069a87a2ee5ea89f3ca6fcb0c32f4fa4b89e0088dd4357715f0e1",
-   "results/verify_N5/mesh.surv.1": "cd421e4e61ab7c822ed4b4e4c59d5d36a5ddc4a2734f8ef4a97c68a18ce76c94"
+   "results/verify_N5/localcert_N5_best.json": "e55c3f4749d9aeecd5ece252fc2b1f9b31c87c6d318b79a7d2d51fea0cac4602",
+   "results/verify_N5/mesh.done": "f92df1ebc545051044019b9f36840e5acd59ee1eda716ae94d1c3dabc6d6ef96",
+   "results/verify_N5/mesh.surv.0": "289322cc34b711df9345464ec2df587cbab28c6d198871fa6ff1b22849e7aebf",
+   "results/verify_N5/mesh.surv.1": "c55bd189b9892c3771b52aa59a7636564c24d20c7b443614469483bb0cd3d65c"
   }
  }
 }

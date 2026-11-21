@@ -125,13 +125,19 @@
  ],
  "stamp": {
   "step": "PROOF.md Step 5 (symmetry and exact value)",
-  "commit": "f520db811f2958a960735f6e7569ce4c36f2a2d3",
+  "commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
   "tree_dirty": false,
+  "tree_checked": [
+   "proof",
+   "csrc",
+   "verify.sh",
+   "build.sh"
+  ],
   "versions": {
-   "python": "3.13.16",
+   "python": "3.13.18",
    "python-flint": "0.9.0",
    "FLINT": "3.6.0",
-   "numpy": "2.5.3",
+   "numpy": "2.5.4",
    "scipy": "1.18.1",
    "sympy": "1.14.0",
    "mpmath": "1.3.0"
@@ -145,10 +151,10 @@
    "results/verify_N5"
   ],
   "machine": "Linux x86_64, 2 cpus",
-  "date_utc": "2026-11-01T19:45:05Z",
-  "seconds": 0.6,
+  "date_utc": "2026-11-05T21:08:36Z",
+  "seconds": 0.8,
   "inputs": {
-   "results/verify_N5/localcert_N5_best.json": "19dca5d1d37f46f100a4d1b0c42289f6e2c552d4241bd378a68422d9354c3ee5"
+   "results/verify_N5/localcert_N5_best.json": "ac74b977da202117ba5f541b85912506e55f6b27661ef7161708dcc0eee752e7"
   }
  }
 }

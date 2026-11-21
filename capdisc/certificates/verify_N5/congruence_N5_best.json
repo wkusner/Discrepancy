@@ -34,13 +34,19 @@
  "label": "Krawczyk-verified (Arb)",
  "stamp": {
   "step": "PROOF.md Step 6 (congruence of the images)",
-  "commit": "768cefc0fa4a7b5c840a7bcac8e68a7f09bc34ff",
+  "commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
   "tree_dirty": false,
+  "tree_checked": [
+   "proof",
+   "csrc",
+   "verify.sh",
+   "build.sh"
+  ],
   "versions": {
-   "python": "3.13.16",
+   "python": "3.13.18",
    "python-flint": "0.9.0",
    "FLINT": "3.6.0",
-   "numpy": "2.5.3",
+   "numpy": "2.5.4",
    "scipy": "1.18.1",
    "sympy": "1.14.0",
    "mpmath": "1.3.0"
@@ -53,12 +59,12 @@
    "results/verify_N5"
   ],
   "machine": "Linux x86_64, 2 cpus",
-  "date_utc": "2026-11-01T01:31:09Z",
-  "seconds": 0.3,
+  "date_utc": "2026-11-05T20:49:54Z",
+  "seconds": 0.4,
   "inputs": {
-   "results/verify_N5/symcert_N5_best_img0.json": "1d557d5a99892a7bd68bd91bc191b2ab999a8a1ac07a10bdeb6c2da815a4dce3",
-   "results/verify_N5/symcert_N5_best_img1.json": "e0e20bfd4f0f04adb1775b8f3ad5030852456616135d86126dff22f9ee012f44",
-   "results/verify_N5/symcert_N5_best_img2.json": "58dd934200809c2ac630d46442e2f60f1e40d49250533525debbcd2910969a7f"
+   "results/verify_N5/symcert_N5_best_img0.json": "0d67e3988cb2a6d9d5f612e7669082c4f1a33ae479b5ad8695e992058946d20f",
+   "results/verify_N5/symcert_N5_best_img1.json": "0dd75ff249c928ad23ac5ed495aca7f53197947f63903c6df019e71ecbac6be7",
+   "results/verify_N5/symcert_N5_best_img2.json": "f208e9a3343a096f49e2196f4a0ea048e6cdabb6ecd50feba32cac01efcdb435"
   }
  }
 }
