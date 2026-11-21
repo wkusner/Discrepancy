@@ -10,13 +10,17 @@
 # 4. runs Step 2b (second mesh pass), Step 3 (refinement) and the chain checker, logging to verify.log.
 # The first-pass binary was built from an older commit; the rigorous code path it ran (cell bounds, first-order
 # bound, splitting) is unchanged since (git diff 768cefc -- csrc/ only adds --cells), which verify.log records.
+#
+# OUT (default results/verify_N<N>): the run directory.  Variant B for N = 7 (2026-11-21) re-runs Steps 4, 2b, 3 at
+# a later commit in a fresh directory whose first-pass files (mesh.done, mesh.surv.*, mesh.surv.sha256, mesh.out,
+# mesh.err) are read-only links to the original run's, so the earlier second pass and its chain are kept.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 N=${1:?usage: jobs/verify_continue.sh N}
 THREADS=${THREADS:-4}
 PY=${PY:-$HOME/sphcap-env/bin/python}; [ -x "$PY" ] || PY=python3
 declare -A NAME=([7]=N7_best) RBOX=([7]=1e-4) EPS2=([7]=0.0078125)
-nm=${NAME[$N]}; OUT=results/verify_N$N
+nm=${NAME[$N]}; OUT=${OUT:-results/verify_N$N}
 MESH_OPTS=${MESH_OPTS---first-order --fo-emax 0.1}
 log() { echo "$(date '+%F %T')  $*" | tee -a "$OUT/verify.log"; }
 until [ -f "$OUT/mesh.done" ]; do sleep 10; done
