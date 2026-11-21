@@ -299,10 +299,12 @@ def local_upgrade(name, lc):
     them, so D(q*) = D* is not established there (code audit 2026-11-04, finding 2; the N = 8 certificate is in this
     state).  Such a record keeps its level-0 value, with a note."""
     l = json.load(open(lc))
-    if not (l.get('verified') and all(im.get('verified') for im in l['images'])): return {}
+    # checked before the verified flag: since the audit fixes (051990c) the N = 8 file itself says verified: false
+    # for this reason, and the record must keep its note either way
     if any(im.get('extra_caps') for im in l['images']):
         return dict(value_note='local verification incomplete (audit 2026-11-04): the local verification does not bound '
                                'its redundant worst caps, so it gives no enclosure of the value; level 0 only')
+    if not (l.get('verified') and all(im.get('verified') for im in l['images'])): return {}
     enc = l['images'][0]['D_enclosure']; rel = os.path.relpath(lc, ROOT)
     return dict(
         value_extra=[dict(
