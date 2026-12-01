@@ -1,0 +1,10 @@
+*.pyc
+STATUS.md
+__pycache__/
+capcert
+capcert_rig
+logs/
+results/
+capcert_arb
+build_arb.err
+explore/classify_all.log

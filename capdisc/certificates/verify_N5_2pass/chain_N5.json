@@ -1,0 +1,69 @@
+{
+ "N": 5,
+ "name": "N5_best",
+ "level": "full",
+ "directory": "results/verify_N5",
+ "checks": {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5": true,
+  "C6": true,
+  "C7": true,
+  "C8": true
+ },
+ "notes": [],
+ "verdict": "chain complete",
+ "flags": [],
+ "routes": {
+  "mesh": {
+   "binding": "stamp",
+   "files": 2,
+   "records": 14085
+  },
+  "mesh2_input": {
+   "directory": "same_dir=1 in mesh2.done",
+   "binding": "hashes (from_stamp, in.<t>)"
+  },
+  "mesh2": {
+   "binding": "stamp",
+   "files": 2,
+   "records": 2626
+  }
+ },
+ "code": {
+  "certificate_commits": {
+   "local": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "refinement": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "congruence": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img0": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img1": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img2": "08c731543c80502d92e26ef7f53d4844a5142df5"
+  },
+  "mesh_commits": {
+   "mesh": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "mesh2": "08c731543c80502d92e26ef7f53d4844a5142df5"
+  },
+  "checker_commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
+  "checker_tree_dirty": false,
+  "proof_code_same_as_checker": true,
+  "differing_files": []
+ },
+ "T": "2912258562708313/9007199254740992",
+ "D_star_upper": "202078531873782876605498105276264781019/625000000000000000000000000000000000000",
+ "files": {
+  "congruence_N5_best.json": "fbab380367f4fa264487a820cf9ef3f7d1048cd50e21c9f1c0fb7d47c3586b86",
+  "localcert_N5_best.json": "ac74b977da202117ba5f541b85912506e55f6b27661ef7161708dcc0eee752e7",
+  "mesh.done": "83827e0c6f21461737fc278d60ab2801675ae76f8f3c814c80dbd3dd75285a19",
+  "mesh.surv.0": "3aad948832ba4a61bab271c819b7fb4d888937a436a2dd6bb600ec7606536125",
+  "mesh.surv.1": "2f0a2e45fcbbdb12af5c63e4816653fcae228801abcdf40e1d0322cd6d3b0dce",
+  "mesh2.done": "39f74d34dc429bedb4184f828d21b7ffdc1a176dba760274f68c91b71039cdb3",
+  "mesh2.refine.json": "4546c81b7ddade423c2310c945841980c24301e94bc7bcf527bc538ed677e49a",
+  "mesh2.surv.0": "5741f1bb7a09d6c42a9b63e3516be7baed7e1450fb848fe20cf5492ddbf605fd",
+  "mesh2.surv.1": "0e7c37fc52f275cf6e92a920d6aa7b4113ab82736f0974c91f70a710fdc2a39d",
+  "symcert_N5_best_img0.json": "ef74885deaedcba3f7e7ab8f44c61e074a3140e13389dd2ab6956ec83ded6132",
+  "symcert_N5_best_img1.json": "943ad4bcf4f43d241677b01b7dfa397051a41c429890e4e3470fdc53289d8fa0",
+  "symcert_N5_best_img2.json": "728d0b5a37b7fb6fa269416908d7b25e66dd71f22f5cffa136bbbcd194a1d9bf"
+ }
+}

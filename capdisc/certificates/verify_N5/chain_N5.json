@@ -1,0 +1,56 @@
+{
+ "N": 5,
+ "name": "N5_best",
+ "level": "full",
+ "directory": "results/verify_N5",
+ "checks": {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5": true,
+  "C6": true,
+  "C7": true,
+  "C8": true
+ },
+ "notes": [],
+ "verdict": "chain complete",
+ "flags": [],
+ "routes": {
+  "mesh": {
+   "binding": "stamp",
+   "files": 2,
+   "records": 14085
+  }
+ },
+ "code": {
+  "certificate_commits": {
+   "local": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "refinement": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "congruence": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img0": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img1": "08c731543c80502d92e26ef7f53d4844a5142df5",
+   "symmetric img2": "08c731543c80502d92e26ef7f53d4844a5142df5"
+  },
+  "mesh_commits": {
+   "mesh": "08c731543c80502d92e26ef7f53d4844a5142df5"
+  },
+  "checker_commit": "08c731543c80502d92e26ef7f53d4844a5142df5",
+  "checker_tree_dirty": false,
+  "proof_code_same_as_checker": true,
+  "differing_files": []
+ },
+ "T": "2912258562708313/9007199254740992",
+ "D_star_upper": "202078531873782876605498105276264781019/625000000000000000000000000000000000000",
+ "files": {
+  "congruence_N5_best.json": "247765f275c2e399dac71c46d4d113e8f4c81c21fd10ab8512f7393331dd9735",
+  "localcert_N5_best.json": "e55c3f4749d9aeecd5ece252fc2b1f9b31c87c6d318b79a7d2d51fea0cac4602",
+  "mesh.done": "f92df1ebc545051044019b9f36840e5acd59ee1eda716ae94d1c3dabc6d6ef96",
+  "mesh.refine.json": "b73848f66908bddcb58f9b674c1db9f3658f12d90bedad8a70db6eb5cde7fedb",
+  "mesh.surv.0": "289322cc34b711df9345464ec2df587cbab28c6d198871fa6ff1b22849e7aebf",
+  "mesh.surv.1": "c55bd189b9892c3771b52aa59a7636564c24d20c7b443614469483bb0cd3d65c",
+  "symcert_N5_best_img0.json": "0d67e3988cb2a6d9d5f612e7669082c4f1a33ae479b5ad8695e992058946d20f",
+  "symcert_N5_best_img1.json": "0dd75ff249c928ad23ac5ed495aca7f53197947f63903c6df019e71ecbac6be7",
+  "symcert_N5_best_img2.json": "f208e9a3343a096f49e2196f4a0ea048e6cdabb6ecd50feba32cac01efcdb435"
+ }
+}

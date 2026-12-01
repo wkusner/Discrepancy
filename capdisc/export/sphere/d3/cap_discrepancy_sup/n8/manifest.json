@@ -1,0 +1,43 @@
+{
+ "N": 8,
+ "command": "python jobs/atlas_pipeline.py 8",
+ "functional": "cap_discrepancy_sup",
+ "generated_by": {
+  "classifier_version": "ac44d3513e175f54",
+  "code_modified": false,
+  "commit": "e111c3d",
+  "last_code_commit": "e111c3d",
+  "script": "jobs/atlas_pipeline.py",
+  "scripts": {
+   "jobs/atlas_export.py": "239a1554129c51681dc46508f30eb28a8a1f640378f130a8d439b20db4e38eaa",
+   "jobs/atlas_pipeline.py": "203f0958e8e7fd9aee6ba9535711cb07b276df5630983f56a9b2a7579d874c59",
+   "jobs/atlas_stuck.py": "1b06123cfb7924cff1a73d590e7b9d984e48bce0b068082d1fd4fd6c855e6f32",
+   "sphcap/__init__.py": "b743a501cdca261f22070408889f50db0f5f6b51eef761a33f95b0ef804c4227",
+   "sphcap/balance.py": "03eec9b45eaeeb03ab41c9488bd816cd660410d919389bf5c6e9f9f2100e3ead",
+   "sphcap/stuck.py": "0a3ceb9a16622d4f339916c17f712427ee7c086d847da98e2d0721f9be094d7d"
+  },
+  "versions": {
+   "jsonschema": "4.26.0",
+   "numpy": "2.5.3",
+   "python": "3.13.18",
+   "scipy": "1.18.1"
+  }
+ },
+ "inputs": [
+  {
+   "commit": "c85345a",
+   "file": "sphcap/data/critical_configurations.json",
+   "format": "critical-configurations",
+   "records": 3,
+   "sha256": "0097f707b1174bcf13b83062077d9eee2f0f9bc66d5b4e458ce1f14084676bfb"
+  }
+ ],
+ "observations": 3,
+ "outputs": {
+  "observations.json": "9d778c5a4f32a18c0659b3ca48bec78c9f46fb606f31c51a472ebc54fbcfad4a",
+  "observations.jsonl": "bc058dd955acb254425779bf52783644f6a42add4c3f0d4ad3e1479eed99747b",
+  "stuck.jsonl": "e4757df3b15eb2750ea6b8eeec41fa01ac577e9313f0bdd8bf07faa34c9f23a1"
+ },
+ "schema_version": "0.2.0",
+ "search_passes": 0
+}

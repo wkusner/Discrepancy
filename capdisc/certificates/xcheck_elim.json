@@ -1,0 +1,24 @@
+{
+ "5": {
+  "eliminant_degree": 12,
+  "factor_degrees": [
+   12
+  ],
+  "factor_meeting_enclosure_is_P_N": true,
+  "verified": true,
+  "note": "msolve rational reconstruction is multi-modular (probabilistic): a cross-check of the deterministic sympy resultants",
+  "kernel": "msolve (F4 Groebner basis, elimination order) + sympy factorization"
+ },
+ "6": {
+  "eliminant_degree": 16,
+  "factor_degrees": [
+   1,
+   1,
+   12
+  ],
+  "factor_meeting_enclosure_is_P_N": true,
+  "verified": true,
+  "note": "msolve rational reconstruction is multi-modular (probabilistic): a cross-check of the deterministic sympy resultants",
+  "kernel": "msolve (F4 Groebner basis, elimination order) + sympy factorization"
+ }
+}
